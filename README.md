@@ -1,4 +1,4 @@
-# glippy.dev
+# Glippy
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,113 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-glippy.dev is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://glippy.dev/
+Glippy provides a GEO Agent-Readiness Checker that evaluates websites for AI agent compatibility, LLM crawler friendliness, and generative search engine optimization across 16 categories. It helps developers improve their site’s readiness for emerging AI-driven discovery and interaction.
+
+**Areas:** GEO · AI · Optimization · Readiness · Analytics
+
+## Glippy on APIs.io
+
+Everything profiled for Glippy is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/glippy-dev/](https://apis.io/providers/glippy-dev/)** — or go straight to one of the APIs or properties below.
+
+### APIs (1)
+
+- [Glippy MCP](https://apis.io/apis/glippy-dev/glippy-mcp/) — Glippy MCP provides GEO analysis tools for AI assistants, with documentation at the MCP docs site.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Glippy Authentication](https://apis.io/security/glippy-dev/glippy-dev-authentication/)
+- [Glippy Domain Security](https://apis.io/security/glippy-dev/glippy-dev-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Glippy Plans Pricing](https://apis.io/plans/glippy-dev/glippy-dev-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://glippy.dev/)
+- [Documentation](https://www.glippy.dev/mcp/docs/)
+- [Getting started](https://www.glippy.dev/mcp/docs/getting-started)
+- [Pricing](https://www.glippy.dev/desktop/pricing/)
+- [Support](https://www.glippy.dev/support/)
+- [Terms of service](https://www.glippy.dev/terms/)
+- [Privacy policy](https://www.glippy.dev/privacy/)
+
+## API Evangelist rating
+
+**Kin Score 23.6** — emerging · rubric 0.46.3 · scored 2026-12-31
+
+| Facet | Score |
+|---|---|
+| Discoverability | 64.3 |
+| Contract quality | 0.0 |
+| Contract governance | 0.0 |
+| Operational transparency | 0.0 |
+| Developer ergonomics | 37.2 |
+| Access clarity | 48.5 |
+
+**Agent readiness 5.5** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | — |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | na |
+| Ratelimit Headers Declared | na |
+| Billing Self Service API | na |
+| Account Automation | na |
+
+**Regulatory alignment 15.2** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/glippy-dev/](https://apis.io/providers/glippy-dev/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Glippy: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/glippy-dev/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
